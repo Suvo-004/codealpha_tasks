@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Age Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Age Calculator</h1>
+    <label for="dob">Enter your Date of Birth:</label>
+    <input type="date" id="dob" max="" />
+    <button id="calcBtn">Calculate Age</button>
+
+    <p id="errorMsg" class="error"></p>
+
+    <div class="results">
+      <p><strong>Years:</strong> <span id="years">—</span></p>
+      <p><strong>Months:</strong> <span id="months">—</span></p>
+      <p><strong>Days:</strong> <span id="days">—</span></p>
+      <p><strong>Next Birthday:</strong> <span id="nextBday">—</span></p>
+      <p><strong>Turns:</strong> <span id="turns">—</span> on <span id="weekday">—</span> (<span id="daysLeft">—</span> days left)</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
